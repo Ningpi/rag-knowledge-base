@@ -98,3 +98,4 @@ curl -X POST localhost:18090/ask \
 1. 把字符 TF-IDF 换成中文 embedding，对比混合检索的增益还剩下多少。
 2. 引入 cross-encoder 重排，观察 Recall@5 与 P99 延迟的权衡。
 3. 把 30 条硬查询扩到 200 条，并做双人标注 + 一致性统计。
+4. 当前检索为关键词（BM25/TF-IDF），缺少向量检索与引用溯源。
